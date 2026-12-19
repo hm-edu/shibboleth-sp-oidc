@@ -64,7 +64,7 @@ jobs:
   test-e2e:
     runs-on: ubuntu-latest
     container:
-      image: mcr.microsoft.com/playwright:v1.66.0-jammy-amd64@sha256:450abbbcc3b15265e0b639598bc34f7c3a494a7c35856053f8f01f74dced1bfb
+      image: mcr.microsoft.com/playwright:v1.66.1-jammy-amd64@sha256:8b75bd366f22230f551dec81ab5aa06ddcf0b5e17e76ed99d84b4af3e880c748
     env:
       HOME: /root
     steps:
