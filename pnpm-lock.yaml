@@ -257,7 +257,7 @@ importers:
         version: 5.1.2(vitest@5.1.2)
       eslint-config-prettier:
         specifier: ^10.0.0
-        version: 10.2.0(eslint@10.17.0)
+        version: 10.3.0(eslint@10.17.0)
       husky:
         specifier: ^9.0.11
         version: 9.1.7
@@ -1671,8 +1671,8 @@ packages:
       typescript:
         optional: true
 
-  eslint-config-prettier@10.2.0:
-    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
+  eslint-config-prettier@10.3.0:
+    resolution: {integrity: sha512-eJ3JpQvSw06A4l9S+W+XrOV7ZvDRACHJHibU232CvdU++1dZ5LlbSwi6zbsajrloLpF8TX4uxCTIskIRVeKClQ==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -4396,7 +4396,7 @@ snapshots:
       - supports-color
       - tsrs
 
-  eslint-config-prettier@10.2.0(eslint@10.17.0):
+  eslint-config-prettier@10.3.0(eslint@10.17.0):
     dependencies:
       eslint: 10.17.0
 
